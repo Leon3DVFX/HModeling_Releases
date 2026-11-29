@@ -2,15 +2,15 @@
 
 [Русский](#русский) · [English](#english)
 
-| Houdini | Platform | Download |
-| --- | --- | --- |
-| 22.0.466 | Windows x64 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Linux x86-64 | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
-| 22.0.466 | macOS arm64 | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Linux x86-64 | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
-| 22.0.368 | macOS arm64 | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
+| Houdini | Platform | HModeling Tools | Download |
+| --- | --- | --- | --- |
+| 22.0.466 | Windows x64 | 1.1.0 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
+| 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
+| 22.0.429 | Windows x64 | 1.1.0 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.1.0 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
+| 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
 ## Русский
 
@@ -24,8 +24,9 @@
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
 
-### Последние изменения · Windows x64 · 22.0.466, 22.0.429, 22.0.368
+### 1.1.0 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
 
+- Версия комплекта указана внизу параметров каждой ноды HModeling Tools.
 - **Edit Poly · Curve Warp.** Деформация компонентов и сплайнов по направляющей. Режим Centerline подходит для труб и хвостов, а Soft Handles передаёт перемещение и вращение соседним ручкам. Доступно через Agent Bridge.
 - **Edit Poly · Last Action.** Единое поведение числовых полей, колеса и фокуса во вьюпорте.
 
@@ -41,7 +42,8 @@ If two Houdini builds share one preferences folder, swap the plugin when switchi
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
 
-### Latest changes · Windows x64 · 22.0.466, 22.0.429, 22.0.368
+### 1.1.0 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
 
+- The package version appears at the bottom of each HModeling Tools node's parameters.
 - **Edit Poly · Curve Warp.** Deform components and splines along a guide. Centerline fits tubes and tails, and Soft Handles shares movement and rotation with nearby handles. Available through Agent Bridge.
 - **Edit Poly · Last Action.** Consistent numeric input, mouse-wheel behavior, and viewport focus.
