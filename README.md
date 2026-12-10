@@ -4,11 +4,11 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.466 | Windows x64 | 1.5.0 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.15 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.0 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.0 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.15 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.15 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -24,9 +24,9 @@
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
 
-### 1.5.0 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
+### 1.5.15 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
 
-Проверено открытие ранее сохранённых HIP во всех трёх версиях Houdini.
+UV Editor получил процедурную цепочку с Cut, Unfold и Pack, режимы показа швов в 3D и цветовую маркировку ручной и процедурной пар портов. Процедурная цепочка доступна через API и MCP.
 
 ## English
 
@@ -40,6 +40,6 @@ If two Houdini builds share one preferences folder, swap the plugin when switchi
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
 
-### 1.5.0 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
+### 1.5.15 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
 
-Opening existing HIP files was verified on all three Houdini builds.
+UV Editor adds a procedural chain with Cut, Unfold, and Pack, 3D seam display modes, and color-coded port pairs for the manual and procedural workflows. The procedural chain is available through the API and MCP.
