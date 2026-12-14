@@ -4,11 +4,11 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.466 | Windows x64 | 1.5.15 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.16 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.15 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.15 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.16 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.16 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -23,6 +23,10 @@
 Если две сборки Houdini используют одну папку настроек, меняйте плагин при смене сборки. Для Linux нужны glibc 2.38+ и libstdc++ с `GLIBCXX_3.4.32`. [Контрольные суммы](SHA256SUMS.txt)
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
+
+### 1.5.16 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
+
+На пустой ноде Edit Poly **Shift+ПКМ** открывает радиальное меню Create с примитивами Point, Plane, Box, Cylinder и Sphere. Примитив создаётся в локальном нуле, его параметры доступны в предпросмотре Last Action. Create также доступен после Delete All и через API и MCP.
 
 ### 1.5.15 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
 
@@ -39,6 +43,10 @@ UV Editor получил процедурную цепочку с Cut, Unfold и
 If two Houdini builds share one preferences folder, swap the plugin when switching builds. Linux requires glibc 2.38+ and libstdc++ providing `GLIBCXX_3.4.32`. [Checksums](SHA256SUMS.txt)
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
+
+### 1.5.16 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
+
+On an empty Edit Poly node, **Shift+RMB** opens the Create marking menu with Point, Plane, Box, Cylinder, and Sphere. Each primitive starts at the local origin, with editable preview settings in Last Action. Create is also available after Delete All and through the API and MCP.
 
 ### 1.5.15 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
 
