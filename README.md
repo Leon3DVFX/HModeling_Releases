@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.5.48 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.5.48 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.5.50 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.50 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.48 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.48 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.50 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.50 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -24,6 +24,10 @@
 Если две сборки Houdini используют одну папку настроек, меняйте плагин при смене сборки. Для Linux нужны glibc 2.38+ и libstdc++ с `GLIBCXX_3.4.32`. [Контрольные суммы](SHA256SUMS.txt)
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
+
+### 1.5.50 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+В Houdini 22.0.508 восстановлены радиальное меню Edit Poly по **Shift+ПКМ** и подтверждение операции по **ПКМ**. В UV Editor исправлено направление стрелки U.
 
 ### 1.5.48 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
@@ -48,6 +52,10 @@ UV Editor получил процедурную цепочку с Cut, Unfold и
 If two Houdini builds share one preferences folder, swap the plugin when switching builds. Linux requires glibc 2.38+ and libstdc++ providing `GLIBCXX_3.4.32`. [Checksums](SHA256SUMS.txt)
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
+
+### 1.5.50 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+Restored the **Shift+RMB** marking menu and **RMB** confirmation in Edit Poly on Houdini 22.0.508. Corrected the U-axis arrow in UV Editor.
 
 ### 1.5.48 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
