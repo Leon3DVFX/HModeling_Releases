@@ -4,6 +4,7 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
+| 22.0.508 | Windows x64 | 1.5.48 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Windows x64 | 1.5.48 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
@@ -24,7 +25,7 @@
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
 
-### 1.5.48 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
+### 1.5.48 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
 В Edit Poly появился Helix. Он продолжает открытый сплайн в режиме Extend или обвивает открытый либо замкнутый сплайн в режиме Wrap. Инструмент доступен в меню кривых по **Shift+ПКМ**, через API и MCP.
 
@@ -48,7 +49,7 @@ If two Houdini builds share one preferences folder, swap the plugin when switchi
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
 
-### 1.5.48 · Windows x64 · 22.0.466, 22.0.429, 22.0.368
+### 1.5.48 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
 Edit Poly adds Helix. Extend grows an open spline, and Wrap coils around an open or closed spline. Helix is available from the **Shift+RMB** curve menu and through the API and MCP.
 
