@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.5.52 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.5.52 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.5.53 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.53 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.52 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.52 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.53 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.53 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -24,6 +24,12 @@
 Если две сборки Houdini используют одну папку настроек, меняйте плагин при смене сборки. Для Linux нужны glibc 2.38+ и libstdc++ с `GLIBCXX_3.4.32`. [Контрольные суммы](SHA256SUMS.txt)
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
+
+### 1.5.53 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+**Road Curve** в Sculpt Editor формирует полотно, выемки и насыпи на HeightField по редактируемым кривым Безье. **Auto Route** проводит трассу через опорные точки с помощью A* или Дейкстры. **Slope Softness** скругляет стык откосов с рельефом в пределах Tie-in Width, сохраняя ширину и высоту полотна.
+
+**Mask Roadbed** защищает только полотно. Эту защиту можно размыть или стереть обычными инструментами Sculpt Mask. Применение, правка и удаление трасс доступны через API и MCP.
 
 ### 1.5.52 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
@@ -62,6 +68,12 @@ UV Editor получил процедурную цепочку с Cut, Unfold и
 If two Houdini builds share one preferences folder, swap the plugin when switching builds. Linux requires glibc 2.38+ and libstdc++ providing `GLIBCXX_3.4.32`. [Checksums](SHA256SUMS.txt)
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
+
+### 1.5.53 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+**Road Curve** in Sculpt Editor grades a roadbed and its cut and fill slopes on a HeightField from editable Bézier curves. **Auto Route** runs A* or Dijkstra through the specified waypoints. **Slope Softness** rounds the transition into the terrain within Tie-in Width and preserves the width and height of the roadbed.
+
+**Mask Roadbed** protects the roadbed. Blur or erase that protection with the regular Sculpt Mask tools. Applying, editing and deleting routes are available via the API and MCP.
 
 ### 1.5.52 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
