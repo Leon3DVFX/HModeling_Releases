@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.5.54 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.5.54 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.5.55 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.55 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.54 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.54 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.55 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.55 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -24,6 +24,12 @@
 Если две сборки Houdini используют одну папку настроек, меняйте плагин при смене сборки. Для Linux нужны glibc 2.38+ и libstdc++ с `GLIBCXX_3.4.32`. [Контрольные суммы](SHA256SUMS.txt)
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
+
+### 1.5.55 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+Кисть **Noise** в Sculpt Editor добавляет детали на HeightField. В **Modes** доступны Smooth, Ridged, Simplex, Worley, Warped Cells и Layered Ridges. **Roughness** задаёт вклад мелких октав, а **Offset U/V** сдвигает рисунок вдоль рельефа. Квадратное превью показывает образец шириной в диаметр кисти и автоматически подбирает контраст. **Radius** можно менять прямо под образцом.
+
+Кисть учитывает Sculpt Mask. Один мазок записывается одним шагом Undo. Настройки и мазки доступны через Python API и MCP.
 
 ### 1.5.54 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
@@ -72,6 +78,12 @@ UV Editor получил процедурную цепочку с Cut, Unfold и
 If two Houdini builds share one preferences folder, swap the plugin when switching builds. Linux requires glibc 2.38+ and libstdc++ providing `GLIBCXX_3.4.32`. [Checksums](SHA256SUMS.txt)
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
+
+### 1.5.55 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+The **Noise** brush in Sculpt Editor adds detail to HeightFields. **Modes** offers Smooth, Ridged, Simplex, Worley, Warped Cells, and Layered Ridges. **Roughness** controls fine octave strength, and **Offset U/V** moves the pattern along the terrain. The square preview fits the contrast across one brush diameter. Adjust **Radius** directly below the sample.
+
+Noise respects Sculpt Mask and records one Undo step per stroke. Noise settings and strokes are available through the Python API and MCP.
 
 ### 1.5.54 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
