@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.5.55 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.5.55 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.5.57 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.57 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.55 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.55 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.57 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.57 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -24,6 +24,12 @@
 Если две сборки Houdini используют одну папку настроек, меняйте плагин при смене сборки. Для Linux нужны glibc 2.38+ и libstdc++ с `GLIBCXX_3.4.32`. [Контрольные суммы](SHA256SUMS.txt)
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
+
+### 1.5.57 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+Кисть **Distortion** плавно смещает детали HeightField в плоскости рельефа. **Scale** задаёт размер изгибов, а **Noise Amount** — их нерегулярность. Кисть учитывает Sculpt Mask, записывает один шаг Undo на мазок и доступна через Python API и MCP.
+
+В набор HeightField также вошли **Strata** и **Ripples**. **Apply History** компактно сохраняет итоговый рельеф и оставляет трассы Road Curve доступными для правки.
 
 ### 1.5.55 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
@@ -78,6 +84,12 @@ UV Editor получил процедурную цепочку с Cut, Unfold и
 If two Houdini builds share one preferences folder, swap the plugin when switching builds. Linux requires glibc 2.38+ and libstdc++ providing `GLIBCXX_3.4.32`. [Checksums](SHA256SUMS.txt)
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
+
+### 1.5.57 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+The **Distortion** brush bends existing HeightField detail sideways. Use **Scale** to set the size of bends and **Noise Amount** to vary their regularity. The brush respects Sculpt Mask, records one Undo step per stroke, and is available through the Python API and MCP.
+
+HeightFields also gain **Strata** and **Ripples**. **Apply History** compacts the saved terrain and keeps Road Curve routes editable.
 
 ### 1.5.55 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
