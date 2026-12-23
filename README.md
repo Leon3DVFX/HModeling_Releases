@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.5.57 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.5.57 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.5.58 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.58 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.57 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.57 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.58 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.58 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -24,6 +24,12 @@
 Если две сборки Houdini используют одну папку настроек, меняйте плагин при смене сборки. Для Linux нужны glibc 2.38+ и libstdc++ с `GLIBCXX_3.4.32`. [Контрольные суммы](SHA256SUMS.txt)
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
+
+### 1.5.58 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+В Sculpt Editor кисть **Bank Blend** смягчает бровку и подножие берегов HeightField. В **Channel** параметр **Bed Width** задаёт ширину дна русла. Во время мазка кисти эрозии подсвечивают всю обработанную область. Настройки кистей доступны через Python API и MCP.
+
+Вкладка **Procedural** обрабатывает группы входных кривых после мазков и выводит готовые трассы на выход 1. Доступны проекция на рельеф, A* и Дейкстра, отдельные откосы выемки и насыпи и слои `roadbed`, `road_cut`, `road_fill`, `road_tie_in`. Для отображения HeightField можно выбрать **Base Color** и настроить **Cavity**.
 
 ### 1.5.57 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
@@ -84,6 +90,12 @@ UV Editor получил процедурную цепочку с Cut, Unfold и
 If two Houdini builds share one preferences folder, swap the plugin when switching builds. Linux requires glibc 2.38+ and libstdc++ providing `GLIBCXX_3.4.32`. [Checksums](SHA256SUMS.txt)
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
+
+### 1.5.58 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+In Sculpt Editor, **Bank Blend** softens the crest and foot of HeightField banks. Use **Bed Width** in **Channel** to set the width of the channel floor. Erosion brushes highlight the full painted area while you work. Brush settings are available through the Python API and MCP.
+
+The **Procedural** tab grades groups of input curves after the sculpt strokes and publishes the finished routes on output 1. It supports terrain projection, A* and Dijkstra routing, separate cut and fill slopes, and the `roadbed`, `road_cut`, `road_fill`, and `road_tie_in` layers. HeightField display offers **Base Color** and **Cavity** controls.
 
 ### 1.5.57 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
