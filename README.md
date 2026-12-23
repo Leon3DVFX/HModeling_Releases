@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.5.58 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.5.58 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.5.59 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.59 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.58 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.58 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.59 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.59 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -24,6 +24,12 @@
 Если две сборки Houdini используют одну папку настроек, меняйте плагин при смене сборки. Для Linux нужны glibc 2.38+ и libstdc++ с `GLIBCXX_3.4.32`. [Контрольные суммы](SHA256SUMS.txt)
 
 Сборки macOS предназначены для Apple Silicon (arm64). В бинарниках указана минимальная версия macOS 27.2.
+
+### 1.5.59 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+В Sculpt Editor кисть **Terrace** формирует ступени HeightField. **Step Height** задаёт перепад высоты, а **Edge Softness** смягчает переходы. Соседние мазки с одинаковыми настройками стыкуются по общему профилю. **Slump** подсвечивает область мазка.
+
+Фоновый расчёт **Exact Erode** наследует пути поиска ресурсов и настройки OpenCL из Houdini. При сбое графа расчёт повторяется с теми же входными данными. Успешный мазок записывается одним шагом Undo.
 
 ### 1.5.58 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
@@ -90,6 +96,12 @@ UV Editor получил процедурную цепочку с Cut, Unfold и
 If two Houdini builds share one preferences folder, swap the plugin when switching builds. Linux requires glibc 2.38+ and libstdc++ providing `GLIBCXX_3.4.32`. [Checksums](SHA256SUMS.txt)
 
 The macOS builds target Apple Silicon (arm64). The binaries specify macOS 27.2 as their minimum deployment version.
+
+### 1.5.59 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
+
+In Sculpt Editor, **Terrace** shapes HeightField slopes into level benches. **Step Height** sets their vertical spacing, and **Edge Softness** rounds the transitions. Adjacent strokes with matching settings share the same terrace profile. **Slump** highlights the painted area.
+
+The **Exact Erode** worker inherits Houdini's resource search path and OpenCL settings. If the solver graph fails, it retries the same input. A completed stroke records one Undo step.
 
 ### 1.5.58 · Windows x64 · 22.0.508, 22.0.466, 22.0.429, 22.0.368
 
