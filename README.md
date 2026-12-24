@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.5.61 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.5.61 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.5.62 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.5.62 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.5.61 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.5.61 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.5.62 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.5.62 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -21,11 +21,11 @@
 
 ### Последние обновления Windows
 
+- **1.5.62** — Исправлены отображение полигональной маски и пропуски под острым углом. Добавлен индикатор наличия маски. Панель Sculpt сохраняет размеры при нажатиях Shift.
 - **1.5.61** — Carve, стилизованные кисти и альфы, Chipped и Scratches в Noise. Панель Sculpt компактнее и сохраняет размеры при мазке. Ctrl меняет направление эффекта во время Drag Dot и Drag Rect.
 - **1.5.60** — Полигональная Noise с превью и типами Pores, Grain, Cracks и Veins.
 - **1.5.59** — Стыковка мазков Terrace, подсветка Slump и восстановление расчёта Exact Erode.
 - **1.5.58** — Процедурные дороги и их маски, Bank Blend, Bed Width для Channel и настройка цвета HeightField.
-- **1.5.57** — Кисти Distortion, Strata и Ripples для HeightField, компактный Apply History и правка Road Curve.
 
 ## English
 
@@ -35,8 +35,8 @@ If Houdini builds share one preferences folder, swap the plugin when switching b
 
 ### Latest Windows updates
 
+- **1.5.62** — Fixed polygon mask display and gaps at grazing angles. Added a mask presence indicator and kept the Sculpt toolbar stable when tapping Shift.
 - **1.5.61** — Carve, stylized brushes and alphas, and Chipped and Scratches in Noise. The compact Sculpt toolbar stays in place during strokes. Ctrl reverses the effect during Drag Dot and Drag Rect.
 - **1.5.60** — Polygon Noise with a preview and Pores, Grain, Cracks, and Veins.
 - **1.5.59** — Continuous Terrace strokes, Slump highlighting, and Exact Erode recovery.
 - **1.5.58** — Procedural roads and masks, Bank Blend, Channel Bed Width, and HeightField color controls.
-- **1.5.57** — HeightField Distortion, Strata, and Ripples brushes, compact Apply History, and editable Road Curves.
