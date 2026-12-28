@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.6.1 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.6.1 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.6.2 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.6.2 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.6.1 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.6.1 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.6.2 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.6.2 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -21,11 +21,11 @@
 
 ### Последние обновления Windows
 
+- **1.6.2** — В Edit Poly Ctrl+D копирует весь сплайн по выбранной точке, сегменту или примитиву. Shift+D повторяет дублирование с трансформацией. Копия выделяется в текущем режиме. Обе операции доступны через API и MCP.
 - **1.6.1** — Separate в Edit Poly размыкает контуры или делит открытые сплайны по выбранным точкам и сразу выделяет новые концы. Один вызов — один Undo. Доступно в маркине, API и MCP. Лента маркина проходит поверх пунктов и привязывается к активному пункту.
 - **1.6.0** — Ускорены широкие штампы Drag Rect в полигональном Sculpt, в том числе серии с альфой, огибающей рёбра. Каждый штамп отменяется отдельно. В Edit Poly исправлены подтверждение Last Action после G и правка сегментов примитивов, скруглены углы панелей вьюпорта.
 - **1.5.67** — Radial Symmetry для полигонального Sculpt с осью X/Y/Z и 2–16 копиями. Mirror и Radial автоматически подхватывают правки рабочего пивота.
 - **1.5.66** — Mirror X/Y/Z для полигональных кистей Sculpt, Mask и Knife. Рабочий пивот задаёт плоскость зеркала, контуры зеркальных курсоров сглажены, удержание J открывает редактирование Ruler.
-- **1.5.65** — Рабочий пивот для трансформации незамаскированной части в Sculpt, замкнутый Knife Curve с отдельными бевелами углов в Linear, исправления Rebuild SDF и стабильный поворот альфы Drag Rect через рёбра.
 
 ## English
 
@@ -35,8 +35,8 @@ If Houdini builds share one preferences folder, swap the plugin when switching b
 
 ### Latest Windows updates
 
+- **1.6.2** — Edit Poly Ctrl+D duplicates an entire spline from a selected point, segment or primitive. Shift+D repeats the duplication with its transform. The copy stays selected in the current component mode. Both operations are available through API and MCP.
 - **1.6.1** — Edit Poly Separate opens closed splines or splits open ones at selected points, selects the new ends, and records one Undo. Available in the marking menu, API and MCP. The marking ribbon draws over the tiles and snaps to the active item.
 - **1.6.0** — Faster wide Drag Rect stamps in polygon Sculpt, including consecutive stamps with wrapped alphas and one Undo each. Edit Poly fixes Last Action confirmation after G, primitive segment edits, and rounded viewport panels.
 - **1.5.67** — Radial Symmetry for polygon Sculpt with X/Y/Z and 2–16 copies. Mirror and Radial follow edits to the Working Pivot automatically.
 - **1.5.66** — Mirror X/Y/Z for polygon Sculpt brushes, Mask and Knife. The Working Pivot can define the mirror plane. Reflected cursor outlines are antialiased. Hold J to edit Ruler guides.
-- **1.5.65** — Working pivot for unmasked polygon Sculpt transforms, closed Knife Curve with per-corner bevels in Linear mode, more reliable Rebuild SDF, and Drag Rect alpha previews that stay aligned across folds.
