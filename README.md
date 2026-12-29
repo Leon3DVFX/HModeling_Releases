@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.6.6 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.6.6 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.6.7 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.6.7 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.6.6 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.6.6 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.6.7 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.6.7 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -21,11 +21,11 @@
 
 ### Последние обновления Windows
 
+- **1.6.7** — Patch пропускает дублирующиеся точки на стыках сплайнов. **Delete Source Curves** включён по умолчанию и доступен в Last Action после Apply. Apply и переключение чекбокса отменяются одним Ctrl+Z каждое. Опция доступна через API и MCP.
 - **1.6.6** — Patch строит направляющие Auto Guide по U и V в одном превью. У направляющих общая точка пересечения и отдельные ручки Безье. Сглаживание сохраняет контур и ряды направляющих. Обе направляющие доступны через API и MCP.
 - **1.6.5** — Patch в Edit Poly строит поверхность внутри замкнутого контура из сплайнов. В Auto Guide доступны направления U/V и ручки Безье. Ctrl+ЛКМ добавляет точку с сохранением формы, Del удаляет внутреннюю точку. Превью, Apply и правка направляющей доступны через API и MCP.
 - **1.6.4** — Skin по умолчанию удаляет исходные сплайны. После Apply их можно вернуть или убрать через **Delete Source Curves** в Last Action. Одно переключение отменяется одним Ctrl+Z. В API и MCP доступен `delete_source_curves`. Skin убирает свободные точки, оставшиеся при схлопывании полос поверхности.
 - **1.6.3** — Skin в Edit Poly строит поверхность по 2–256 сплайновым профилям. Стрелка на маркере разворачивает профиль, −/+ сдвигают его на одну позицию, а перетаскивание меняет профили местами. Skin доступен через API и MCP.
-- **1.6.2** — В Edit Poly Ctrl+D копирует весь сплайн по выбранной точке, сегменту или примитиву. Shift+D повторяет дублирование с трансформацией. Копия выделяется в текущем режиме. Обе операции доступны через API и MCP.
 
 ## English
 
@@ -35,8 +35,8 @@ If Houdini builds share one preferences folder, swap the plugin when switching b
 
 ### Latest Windows updates
 
+- **1.6.7** — Patch ignores duplicate samples at spline joins. **Delete Source Curves** is on by default and remains available in Last Action after Apply. Apply and each toggle can be undone with one Ctrl+Z. The option is available through API and MCP.
 - **1.6.6** — Patch fits U and V Auto Guides together in one preview. The guides share a crossing point and have independent Bézier handles. Smoothing keeps the contour and guide rows fixed. Both guides are available through API and MCP.
 - **1.6.5** — Edit Poly Patch builds a surface inside a closed spline contour. Auto Guide offers U/V directions and Bézier handles. Ctrl+click inserts a point without changing the shape, and Del removes an interior point. Preview, Apply and guide editing are available through API and MCP.
 - **1.6.4** — Skin removes source profiles by default. Change **Delete Source Curves** in Last Action after Apply to restore or remove them with one Undo. Use `delete_source_curves` in API and MCP. Skin cleans up unused points left by collapsed strips.
 - **1.6.3** — Skin builds a surface through 2–256 spline profiles in Edit Poly. Click a marker’s arrow to reverse the profile, use −/+ to move it one place, or drag to swap profiles. Available through API and MCP.
-- **1.6.2** — Edit Poly Ctrl+D duplicates an entire spline from a selected point, segment or primitive. Shift+D repeats the duplication with its transform. The copy stays selected in the current component mode. Both operations are available through API and MCP.
