@@ -4,12 +4,12 @@
 
 | Houdini | Platform | HModeling Tools | Download |
 | --- | --- | --- | --- |
-| 22.0.508 | Windows x64 | 1.6.11 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
-| 22.0.466 | Windows x64 | 1.6.11 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
+| 22.0.508 | Windows x64 | 1.6.12 | [SOP_HModelingTools.dll](22.0.508/dso/SOP_HModelingTools.dll) |
+| 22.0.466 | Windows x64 | 1.6.12 | [SOP_HModelingTools.dll](22.0.466/dso/SOP_HModelingTools.dll) |
 | 22.0.466 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.466/dso/SOP_HModelingTools.so) |
 | 22.0.466 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.466/dso/SOP_HModelingTools.dylib) |
-| 22.0.429 | Windows x64 | 1.6.11 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
-| 22.0.368 | Windows x64 | 1.6.11 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
+| 22.0.429 | Windows x64 | 1.6.12 | [SOP_HModelingTools.dll](22.0.429/dso/SOP_HModelingTools.dll) |
+| 22.0.368 | Windows x64 | 1.6.12 | [SOP_HModelingTools.dll](22.0.368/dso/SOP_HModelingTools.dll) |
 | 22.0.368 | Linux x86-64 | — | [SOP_HModelingTools.so](22.0.368/dso/SOP_HModelingTools.so) |
 | 22.0.368 | macOS arm64 | — | [SOP_HModelingTools.dylib](22.0.368/dso/SOP_HModelingTools.dylib) |
 
@@ -21,11 +21,11 @@
 
 ### Последние обновления Windows
 
+- **1.6.12** — **Drag Rect** в Sculpt обновляет превью при изменении размера и принимает следующий жест, пока предыдущий штамп применяется. Каждый штамп отменяется одним Ctrl+Z. **Knife Rect** и **Knife Circle** быстрее режут плотные сетки.
 - **1.6.11** — **Angle Select** в Edit Poly расширяет выделение полигонов или идёт по связанным рёбрам. Порог 20° меняется через ПКМ по иконке. Зелёный показывает добавление, красный — снятие выделения. Настройки и выделение доступны через API и MCP.
 - **1.6.10** — Двойной клик по UV-стеку открывает переименование. Имя видно на метке лидера и сохраняется в HIP. Список фильтруется по имени или номеру. Переименование поддерживает Undo, оба действия доступны через API и MCP.
 - **1.6.9** — **Select Similar** в UV Editor на Alt+C находит соответствующие точки, рёбра, полигоны и шеллы. Есть допуск по размеру, API и MCP. **Stack Similar** учитывает 3D-форму шеллов. **Safe Frame** сохраняет видимость модели внутри рамки в Vulkan.
 - **1.6.8** — **Stack Similar** в UV Editor находит копии по одному выбранному лидеру и согласует ориентацию симметричных шеллов. Pack возвращает копии на неподвижного лидера, а **Ungroup** сохраняет их UV. Управление стаками доступно через API и MCP. В Edit Poly исправлено сохранение истории после Duplicate → Move.
-- **1.6.7** — Patch пропускает дублирующиеся точки на стыках сплайнов. **Delete Source Curves** включён по умолчанию и доступен в Last Action после Apply. Apply и переключение чекбокса отменяются одним Ctrl+Z каждое. Опция доступна через API и MCP.
 
 ## English
 
@@ -35,8 +35,8 @@ If Houdini builds share one preferences folder, swap the plugin when switching b
 
 ### Latest Windows updates
 
+- **1.6.12** — Sculpt **Drag Rect** updates the stamp preview while resizing and accepts the next gesture while the previous stamp finishes. Each stamp is one Undo. **Knife Rect** and **Knife Circle** apply faster on dense meshes.
 - **1.6.11** — Edit Poly **Angle Select** grows a polygon region or follows connected edges. Right-click the toolbar icon to set Angle (20° by default). Green previews additions and red previews removals. Settings and selection are available through API and MCP.
 - **1.6.10** — Double-click a UV stack to rename it. Names appear on leader badges and persist in the HIP. Filter stacks by name or ID. Renaming supports Undo, and both actions are available through API and MCP.
 - **1.6.9** — UV Editor **Select Similar** on Alt+C finds corresponding points, edges, polygons and shells, with adjustable size tolerance and API/MCP support. **Stack Similar** checks 3D shape when matching shells. **Safe Frame** keeps the Vulkan viewport visible inside the image gate.
 - **1.6.8** — UV Editor **Stack Similar** finds copies from one selected leader and keeps symmetric matches consistently oriented. Pack can return copies to a stationary leader, and **Ungroup** keeps their UVs. Stack controls are available through API and MCP. Edit Poly fixes history saves after Duplicate → Move.
-- **1.6.7** — Patch ignores duplicate samples at spline joins. **Delete Source Curves** is on by default and remains available in Last Action after Apply. Apply and each toggle can be undone with one Ctrl+Z. The option is available through API and MCP.
